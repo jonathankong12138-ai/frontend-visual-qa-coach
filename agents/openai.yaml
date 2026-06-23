@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frontend Visual QA Coach"
+  short_description: "审查前端页面视觉与响应式问题，并生成给开发 Codex 的修复 prompt 和 skill 规则升级建议。"
+  default_prompt: "Use $frontend-visual-qa-coach 审查这个页面的视觉设计和响应式适配问题，输出可交给开发 Codex 继续修改的 prompt，并总结应升级到开发 skill 的底层规则。"
